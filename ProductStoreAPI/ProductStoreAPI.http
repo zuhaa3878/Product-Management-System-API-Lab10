@@ -1,0 +1,19 @@
+### Product Management System API - SMT Lab 10
+### Change the port below to the one shown when the API runs.
+
+@baseUrl = https://localhost:7001
+
+### Get all products
+GET {{baseUrl}}/api/products
+
+### Search products by title
+GET {{baseUrl}}/api/products?search=mouse
+
+### Get one product by id
+GET {{baseUrl}}/api/products/1
+
+### Create and update requests carry form data with a photo,
+### so test them from Swagger / Postman (see README).
+
+### Delete a product
+DELETE {{baseUrl}}/api/products/1
